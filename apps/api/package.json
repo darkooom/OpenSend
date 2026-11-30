@@ -22,7 +22,7 @@
     "@opensend/core": "workspace:*",
     "@opensend/db": "workspace:*",
     "@opensend/providers": "workspace:*",
-    "better-auth": "1.7.10",
+    "better-auth": "1.7.28",
     "express": "5.2.1",
     "ioredis": "5.11.1",
     "nodemailer": "10.1.2",
